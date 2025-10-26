@@ -1,0 +1,181 @@
+{
+  "portfolios": [
+    {
+      "id": "1",
+      "title": "Portfolio"
+    },
+    {
+      "id": "23a6",
+      "username": "jojo",
+      "password": "ki",
+      "highestQualification": "B.Tech",
+      "percentage": "87",
+      "admissionYear": "2021",
+      "passoutYear": "2025",
+      "collegeName": "Konark Institute of Science and Technology",
+      "state": "Odisha",
+      "district": "ganjam",
+      "country": "India",
+      "collegeRegNo": "2101214096"
+    },
+    {
+      "id": "d72a",
+      "username": "jo",
+      "password": "ko",
+      "highestQualification": "B.Tech",
+      "percentage": "56",
+      "admissionYear": "2024",
+      "passoutYear": "2024",
+      "collegeName": "Konark Institute of Science and Technology",
+      "state": "Odisha",
+      "district": "ganjam",
+      "country": "India",
+      "collegeRegNo": "2101214096"
+    },
+    {
+      "id": "6cd2",
+      "username": "jo",
+      "password": "ko"
+    },
+    {
+      "id": "cf0c",
+      "username": "sipi",
+      "password": "si",
+      "highestQualification": "12",
+      "percentage": "76",
+      "admissionYear": "2024",
+      "passoutYear": "2302",
+      "collegeName": "kiit",
+      "state": "Odisha",
+      "district": "ganjam",
+      "country": "India",
+      "collegeRegNo": "2101214096",
+      "personalInfo": {
+        "name": "Tapas",
+        "title": "nayak",
+        "email": "",
+        "phone": "",
+        "location": "",
+        "bio": ""
+      },
+      "education": [
+        {
+          "id": 1,
+          "degree": "B.Tech",
+          "institution": "konark institute of science and technology",
+          "year": "2021-2025",
+          "description": "Final CGPA -8.7"
+        },
+        {
+          "id": 2,
+          "degree": "Higher secondary degree",
+          "institution": "RCM science College",
+          "year": "2019-2021",
+          "description": "Final percentage-73.16%"
+        }
+      ],
+      "projects": [
+        {
+          "id": 1,
+          "title": "weather application",
+          "description": "A simple project using HTML, CSS and javascript where i  could se the current weather information of any city",
+          "codeUrl": "https:5123/github.com",
+          "demoUrl": "https:5123/github.com"
+        },
+        {
+          "id": 2,
+          "title": "E- commerce website",
+          "description": "It is also a website where user can add product to the cart search the product and remove the item . It used reeact js only ",
+          "codeUrl": "https:5123/github.com",
+          "demoUrl": "https:5123/github.com"
+        }
+      ],
+      "hobbies": [
+        "Dancing",
+        "Travelling",
+        "Exploring the internet",
+        "story reading",
+        "reading"
+      ]
+    },
+    {
+      "id": "0986",
+      "username": "spip",
+      "password": "si",
+      "highestQualification": "12",
+      "percentage": "87",
+      "admissionYear": "2021",
+      "passoutYear": "2023",
+      "collegeName": "kit",
+      "state": "Odisha",
+      "district": "ganjam",
+      "country": "India",
+      "collegeRegNo": "2101214096",
+      "personalInfo": {
+        "name": "Padmabati ",
+        "title": "Ojha",
+        "email": "ojhapadmabati333@gmail.com",
+        "phone": "2145789656",
+        "location": "BBSR,Nayapalli",
+        "bio": "A MCA Student . Looking forward to an software engineer",
+        "resume": "https://results.bput.ac.in/#"
+      },
+      "projects": [
+        {
+          "id": 1,
+          "title": "Student management ",
+          "description": "It is made up with react and Json servers backend is used where you can easily perform CRUD operation.",
+          "codeUrl": "",
+          "demoUrl": ""
+        },
+        {
+          "id": 2,
+          "title": "Portfolio",
+          "description": "In this project you could easily perform the CRUD operation also . it is like a template of portfolio ",
+          "codeUrl": "",
+          "demoUrl": ""
+        }
+      ],
+      "education": [
+        {
+          "id": 1,
+          "degree": "MCA",
+          "institution": "GEC",
+          "year": "2024-2025",
+          "description": ""
+        },
+        {
+          "id": 2,
+          "degree": "BCA",
+          "institution": "GEC",
+          "year": "2021-2023",
+          "description": ""
+        }
+      ],
+      "hobbies": [
+        "eating",
+        "dancing",
+        "exploring internet",
+        "reading",
+        "listen to the music"
+      ],
+      "skills": [
+        {
+          "name": "Html",
+          "level": "",
+          "icon": "html"
+        },
+        {
+          "name": "css",
+          "level": "intermediate",
+          "icon": "css"
+        },
+        {
+          "name": "java",
+          "level": "intermediate",
+          "icon": "java"
+        }
+      ]
+    }
+  ]
+}
